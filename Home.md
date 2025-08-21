@@ -24,4 +24,4 @@
   🚀 Quick Start:
   Supports OpenAI API, Azure OpenAI, local models (Ollama), and simulation mode for testing without API keys.
 
-  📝 Research paper: arXiv:2025.xxxxx (pending)
+  📝 Research paper: arXiv:2508.13171
